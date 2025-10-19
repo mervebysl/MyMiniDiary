@@ -3,7 +3,7 @@ from datetime import datetime
 
 db = TinyDB("my_mini_diary.json")
 
-note = input("Bugün ne yaptın?: ")
+note = input("Bugün ne yaptın??: ")
 db.insert({"date": str(datetime.now().date()), "note": note})
 
 for n in db:
